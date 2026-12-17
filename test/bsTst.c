@@ -1,3 +1,5 @@
+/* copyright (c) 2026 lluis sala masdemont. all rights reserved. */
+
 /* To test neuron training. */
 
 #include "../bs.h"

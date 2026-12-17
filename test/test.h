@@ -1,3 +1,5 @@
+/* copyright (c) 2026 lluis sala masdemont. all rights reserved. */
+
 /* To write unit tests. */
 
 #ifndef test_h
