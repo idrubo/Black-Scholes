@@ -257,7 +257,7 @@ double expCall (double S, double K, double T, double r, double sigma)
   double i, j; /* i keeps track of space steps and j of time steps. */
 
   /* Tou build the grid. */
-  unsigned long S0 = 0.0, S1 = 3.0 * S, I = 4.0e3;
+  double S0 = 0.0, S1 = 3.0 * S, I = 4.0e3;
   struct grid SG;
 
   /* Equation coefficients. */
@@ -273,7 +273,7 @@ double expCall (double S, double K, double T, double r, double sigma)
   setSgrid (& SG, S0, S1, I, T, sigma);
 
   /*
-   * We first need to compute the boudary conditions for u (S, T)
+   * We first need to compute the boundary conditions for u (S, T)
    *
    * u    = max (S - K, 0), ..., u    = max (S - K, 0)
    *  1,0                         I,0
